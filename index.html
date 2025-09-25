@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fala IB - Videocast</title>
+    <!-- Favicon adicionado -->
+    <link rel="icon" href="logo.jpeg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Cor de fundo principal, um azul forte inspirado no logo */
+        .bg-brand-blue {
+            background-color: #0a4daa;
+        }
+        /* Cor de texto para o azul da marca */
+        .text-brand-blue {
+            color: #0a4daa;
+        }
+        /* Estilo para o título com a fonte mais pesada */
+        .title-font {
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-brand-blue shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-center items-center">
+             <!-- IMPORTANTE: Substitua o 'src' abaixo pelo link da sua imagem de logo -->
+            <img src="logo.jpeg" alt="Logo Fala IB" class="h-24 w-24 mr-4 rounded-full border-4 border-white">
+            <div>
+                <h1 class="text-4xl md:text-5xl text-white font-bold title-font">FALA IB</h1>
+                <p class="text-white text-lg">O videocast do Instituto Brasil</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Seção Sobre -->
+        <section class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-brand-blue mb-4">Sobre o Projeto</h2>
+            <p class="max-w-3xl mx-auto text-lg">
+                O "Fala IB" é um projeto criado para a jornada do conhecimento do Instituto Brasil, onde nossos alunos tiveram a oportunidade de entrevistar pessoas que marcaram a história da nossa escola. Conheça mais sobre essas trajetórias inspiradoras em nossos episódios.
+            </p>
+        </section>
+
+        <!-- Seção de Episódios -->
+        <section id="episodios">
+            <h2 class="text-3xl font-bold text-center text-brand-blue mb-8">Episódios</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Episódio 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <!-- Altura do container do vídeo AUMENTADA -->
+                    <div class="h-56">
+                         <iframe src="https://www.youtube.com/embed/JbKUETI9Nd0?si=QSb7wmod86MZ8o7W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="w-full h-full"></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-brand-blue mb-2">Episódio 1: Prof. Rodrigo Samir</h3>
+                        <p class="text-gray-700">
+                            Bate-papo com o ex-professor Rodrigo sobre sua motivação para ensinar, momentos inesquecíveis no Instituto Brasil e reflexões sobre o futuro da educação.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Episódio 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                     <!-- Altura do container do vídeo AUMENTADA -->
+                    <div class="h-56">
+                        <iframe src="https://www.youtube.com/embed/jO40HyROBlI?si=bBCAUpNd7HXqa2o1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="w-full h-full"></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-brand-blue mb-2">Episódio 2: Dijanira</h3>
+                        <p class="text-gray-700">
+                            Entrevista com Dijanira que é funcionária da escola e se alfabetizou após começar a trabalhar no Instituto Brasil, mostrando como a educação transforma vidas dentro e fora da sala de aula.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Episódio 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                     <!-- Altura do container do vídeo AUMENTADA -->
+                    <div class="h-56">
+                        <iframe src="https://www.youtube.com/embed/NZhSFLP0ngA?si=w7_CluqFcH3tC-eq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="w-full h-full"></iframe>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-brand-blue mb-2">Episódio 3: Conceição</h3>
+                        <p class="text-gray-700">
+                           Entrevista com Conceição, que atuou na direção pedagógica do Instituto Brasil e fez parte da história da escola desde 1998, compartilhando sua trajetória, memórias marcantes e a importância da escola em sua vida.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção da Equipe -->
+        <section id="equipe" class="mt-16 text-center">
+            <h2 class="text-3xl font-bold text-brand-blue mb-6">Equipe</h2>
+            <!-- Largura da caixa AUMENTADA de max-w-5xl para max-w-7xl -->
+            <div class="max-w-7xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <p class="text-lg text-gray-700 mb-6">
+                    Este projeto foi idealizado e produzido com muito carinho pelos alunos:
+                </p>
+                <!-- Nomes dos alunos reestruturados em colunas alinhadas -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-2 text-md md:text-lg text-gray-800 font-semibold text-left">
+                    <ul>
+                        <li>Adam Felipi Galdino de Lacerda</li>
+                        <li>Analia Sofia de Sena Cunha Medeiros</li>
+                        <li>Anderson Leonardo Farias da Silva</li>
+                        <li>Ayla Victoria Brito Medeiros de Oliveira</li>
+                        <li>Caio Henrique Narciso de Lima</li>
+                    </ul>
+                    <ul>
+                        <li>Carlos Antônio Gomes de Lima</li>
+                        <li>Emanuel Benicio da Silva Matias</li>
+                        <li>Enzo Nicolas Silva Teixeira de Vasconcelos</li>
+                        <li>Levi Krygger de Carvalho e Silva</li>
+                        <li>Luis Vicente Batista Rodrigues</li>
+                    </ul>
+                    <ul>
+                        <li>Luiz Eduardo da Costa Sales Fernandes</li>
+                        <li>Maria Julia da Silva Mendonça</li>
+                        <li>Maria Rita Alves do Nascimento</li>
+                        <li>Maria Sophia da Rocha Alves</li>
+                        <li>Rafael Galvão Medeiros Pontes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-blue mt-12">
+        <div class="container mx-auto px-6 py-4 text-center text-white">
+            <p>&copy; 2025 Instituto Brasil. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
